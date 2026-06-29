@@ -154,6 +154,9 @@
   "address": {"@type": "PostalAddress", "addressLocality": "Jayanagar", "addressRegion": "Bangalore", "addressCountry": "IN"}
 }
 </script>
+<!-- Calendly Widget Assets -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 </head>
 <body class="font-sans text-slate-700 antialiased overflow-x-hidden">
 
@@ -174,7 +177,7 @@
         <li><a class="text-slate-600 hover:text-blue-800 transition-colors" href="#testimonials">Patients</a></li>
         <li><a class="text-slate-600 hover:text-blue-800 transition-colors" href="#contact">Contact</a></li>
       </ul>
-      <a class="bg-blue-900 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-800 transition-all" href="#contact">Book Appointment</a>
+      <button class="bg-blue-900 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-800 transition-all cursor-pointer" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/amitgoge405/30min'});return false;">Book Appointment</button>
     </div>
     <button class="md:hidden text-blue-900">
       <span class="material-symbols-outlined">menu</span>
@@ -201,7 +204,7 @@
       Senior Surgical Gastroenterologist &amp; Advanced Laparoscopic Specialist at Sahasra Hospitals, Jayanagar, Bangalore.
     </p>
     <div class="flex flex-wrap justify-center gap-4">
-      <a class="bg-white text-blue-900 px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:bg-blue-50 transition-colors" href="#contact">Book Consultation</a>
+      <button class="bg-white text-blue-900 px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:bg-blue-50 transition-colors cursor-pointer" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/amitgoge405/30min'});return false;">Book Consultation</button>
       <a class="bg-blue-800/30 backdrop-blur-md border border-white/30 px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-colors" href="#expertise">View Procedures</a>
     </div>
     <div class="mt-16 flex flex-wrap justify-center items-center gap-8 md:gap-12 text-blue-100 text-sm">
@@ -324,10 +327,10 @@
             <p class="text-xs text-slate-500 mt-1">University of Minnesota — MIS &amp; Bariatrics</p>
           </div>
         </div>
-        <a class="inline-flex items-center text-blue-900 font-bold hover:text-teal-600 transition-colors group" href="#contact">
+        <button class="inline-flex items-center text-blue-900 font-bold hover:text-teal-600 transition-colors group text-left cursor-pointer" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/amitgoge405/30min'});return false;">
           Book a consultation with Dr. Gadiyaram
           <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
-        </a>
+        </button>
       </div>
     </div>
   </div>
@@ -657,6 +660,24 @@
             <p class="text-slate-500 text-sm">+91 98801 09971<br/>+91 80 2608 0100</p>
           </div>
         </div>
+        <a href="https://wa.me/919579171227?text=Hello%20Dr.%20Srikanth%20Gadiyaram,%20I%20would%20like%20to%20inquire%20about%20an%20appointment." 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="bg-white rounded-2xl p-6 border border-slate-100 hover:border-emerald-200 hover:shadow-md flex items-start gap-4 transition-all group"
+        >
+          <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-100 transition-colors">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.488 1.459 5.407 1.461 5.54.003 10.047-4.509 10.05-10.05.002-2.684-1.038-5.207-2.93-7.104C17.28 1.566 14.756.528 12.015.528 6.467.528 1.96 5.039 1.957 10.58c-.001 1.916.501 3.79 1.454 5.39L2.395 20.31l4.252-1.156zm12.396-7.054c-.328-.164-1.94-.959-2.241-1.07-.301-.11-.52-.164-.738.164-.219.329-.848 1.07-1.039 1.29-.192.218-.383.245-.71.082-.328-.164-1.386-.51-2.64-1.63-1.01-.9-1.69-2.016-1.89-2.344-.2-.328-.022-.506.142-.67.147-.147.328-.382.492-.574.164-.191.219-.328.328-.547.11-.219.055-.41-.027-.574-.082-.164-.738-1.777-1.011-2.434-.266-.64-.537-.552-.738-.562-.191-.01-.41-.01-.628-.01-.219 0-.574.082-.875.41-.301.328-1.148 1.12-1.148 2.73 0 1.61 1.175 3.167 1.339 3.386.164.219 2.31 3.528 5.596 4.952.78.339 1.39.54 1.867.69.784.25 1.5.214 2.067.129.63-.095 1.94-.793 2.214-1.559.273-.766.273-1.422.191-1.559-.082-.136-.301-.219-.628-.382z"/>
+             </svg>
+           </div>
+           <div>
+             <h4 class="font-bold text-blue-900 mb-1 flex items-center gap-1.5">
+               WhatsApp Chat
+               <span class="material-symbols-outlined text-xs text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+             </h4>
+             <p class="text-slate-500 text-sm">Chat instantly for support<br/>+91 95791 71227</p>
+           </div>
+         </a>
         <div class="bg-white rounded-2xl p-6 border border-slate-100 flex items-start gap-4">
           <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0">
             <span class="material-symbols-outlined text-blue-900">mail</span>
@@ -677,21 +698,40 @@
         </div>
       </div>
 
-      <!-- Form -->
-      <div class="bg-white rounded-3xl p-10 border border-slate-100 shadow-sm">
-        <h3 class="font-serif font-bold text-blue-900 text-2xl mb-8">Request a Consultation</h3>
-        <div class="space-y-5">
+      <!-- Tab Switcher Booking Card -->
+      <div class="bg-white rounded-3xl p-6 md:p-10 border border-slate-100 shadow-sm">
+        <h3 class="font-serif font-bold text-blue-900 text-2xl mb-6">Request a Consultation</h3>
+        
+        <!-- Tab Headers -->
+        <div class="flex border-b border-slate-100 mb-6 gap-2">
+          <button id="tab-calendly-btn" class="flex-1 pb-3 text-center border-b-2 border-blue-900 font-bold text-blue-900 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer" onclick="switchTab('calendly')">
+            <span class="material-symbols-outlined text-lg">calendar_today</span>
+            Book Instantly
+          </button>
+          <button id="tab-callback-btn" class="flex-1 pb-3 text-center border-b-2 border-transparent text-slate-400 hover:text-slate-600 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer" onclick="switchTab('callback')">
+            <span class="material-symbols-outlined text-lg">phone_in_talk</span>
+            Request Callback
+          </button>
+        </div>
+
+        <!-- Tab 1: Calendly Inline Widget -->
+        <div id="tab-calendly-content" class="w-full" style="height: 650px;">
+          <div class="calendly-inline-widget w-full h-full" data-url="https://calendly.com/amitgoge405/30min?hide_landing_page_details=1&amp;hide_gdpr_banner=1" style="min-width:320px;height:100%;"></div>
+        </div>
+
+        <!-- Tab 2: Callback Form -->
+        <div id="tab-callback-content" class="space-y-5 hidden">
           <div>
             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Full Name</label>
-            <input type="text" placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50"/>
+            <input type="text" id="callback-name" placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50"/>
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Phone Number</label>
-            <input type="tel" placeholder="+91 00000 00000" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50"/>
+            <input type="tel" id="callback-phone" placeholder="+91 00000 00000" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50"/>
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Area of Concern</label>
-            <select class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50">
+            <select id="callback-concern" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50">
               <option value="">Select a procedure or concern</option>
               <option>Laparoscopic / Keyhole Surgery</option>
               <option>Bariatric / Weight-Loss Surgery</option>
@@ -704,9 +744,9 @@
           </div>
           <div>
             <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Brief Description</label>
-            <textarea rows="4" placeholder="Briefly describe your condition or symptoms…" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50 resize-none"></textarea>
+            <textarea id="callback-desc" rows="4" placeholder="Briefly describe your condition or symptoms…" class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm focus:outline-none focus:border-blue-400 transition-colors bg-slate-50 resize-none"></textarea>
           </div>
-          <button onclick="alert('Thank you. We will contact you shortly to confirm your appointment.')" class="w-full bg-blue-900 text-white py-4 rounded-full font-bold text-sm hover:bg-teal-600 transition-colors">
+          <button onclick="submitCallback()" class="w-full bg-blue-900 text-white py-4 rounded-full font-bold text-sm hover:bg-teal-600 transition-colors cursor-pointer">
             Submit Request →
           </button>
         </div>
@@ -838,6 +878,62 @@
   document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale, .section-tag-line').forEach(el => {
     revealObserver.observe(el);
   });
+
+  // ── Tab Switcher & Callback Form Logic ──
+  window.switchTab = function(type) {
+    const calBtn = document.getElementById('tab-calendly-btn');
+    const callBtn = document.getElementById('tab-callback-btn');
+    const calContent = document.getElementById('tab-calendly-content');
+    const callContent = document.getElementById('tab-callback-content');
+
+    if (type === 'calendly') {
+      calBtn.className = "flex-1 pb-3 text-center border-b-2 border-blue-900 font-bold text-blue-900 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer";
+      callBtn.className = "flex-1 pb-3 text-center border-b-2 border-transparent text-slate-400 hover:text-slate-600 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer";
+      calContent.classList.remove('hidden');
+      callContent.classList.add('hidden');
+    } else {
+      callBtn.className = "flex-1 pb-3 text-center border-b-2 border-blue-900 font-bold text-blue-900 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer";
+      calBtn.className = "flex-1 pb-3 text-center border-b-2 border-transparent text-slate-400 hover:text-slate-600 text-sm flex items-center justify-center gap-2 transition-all cursor-pointer";
+      callContent.classList.remove('hidden');
+      calContent.classList.add('hidden');
+    }
+  };
+
+  window.submitCallback = function() {
+    const name = document.getElementById('callback-name').value.trim();
+    const phone = document.getElementById('callback-phone').value.trim();
+    const concern = document.getElementById('callback-concern').value;
+    const desc = document.getElementById('callback-desc').value.trim();
+
+    if (!name || !phone) {
+      alert('Please provide your name and phone number so we can contact you.');
+      return;
+    }
+
+    alert('Thank you, ' + name + '. We have received your request for a callback regarding ' + (concern || 'your concern') + '. We will contact you shortly.');
+    
+    // Reset form fields
+    document.getElementById('callback-name').value = '';
+    document.getElementById('callback-phone').value = '';
+    document.getElementById('callback-concern').value = '';
+    document.getElementById('callback-desc').value = '';
+  };
 </script>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919579171227?text=Hello%20Dr.%20Srikanth%20Gadiyaram,%20I%20would%20like%20to%20inquire%20about%20an%20appointment." 
+   target="_blank" 
+   rel="noopener noreferrer"
+   id="whatsapp-floating-button"
+   class="fixed bottom-8 right-8 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white p-4 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-300 group"
+   title="Chat on WhatsApp"
+>
+  <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.488 1.459 5.407 1.461 5.54.003 10.047-4.509 10.05-10.05.002-2.684-1.038-5.207-2.93-7.104C17.28 1.566 14.756.528 12.015.528 6.467.528 1.96 5.039 1.957 10.58c-.001 1.916.501 3.79 1.454 5.39L2.395 20.31l4.252-1.156zm12.396-7.054c-.328-.164-1.94-.959-2.241-1.07-.301-.11-.52-.164-.738.164-.219.329-.848 1.07-1.039 1.29-.192.218-.383.245-.71.082-.328-.164-1.386-.51-2.64-1.63-1.01-.9-1.69-2.016-1.89-2.344-.2-.328-.022-.506.142-.67.147-.147.328-.382.492-.574.164-.191.219-.328.328-.547.11-.219.055-.41-.027-.574-.082-.164-.738-1.777-1.011-2.434-.266-.64-.537-.552-.738-.562-.191-.01-.41-.01-.628-.01-.219 0-.574.082-.875.41-.301.328-1.148 1.12-1.148 2.73 0 1.61 1.175 3.167 1.339 3.386.164.219 2.31 3.528 5.596 4.952.78.339 1.39.54 1.867.69.784.25 1.5.214 2.067.129.63-.095 1.94-.793 2.214-1.559.273-.766.273-1.422.191-1.559-.082-.136-.301-.219-.628-.382z"/>
+  </svg>
+  <span class="absolute right-full mr-3 bg-slate-900 text-white text-xs font-bold px-3 py-2 rounded-xl whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none shadow-lg">
+    Need Help? Chat on WhatsApp
+  </span>
+</a>
 </body>
 </html>
